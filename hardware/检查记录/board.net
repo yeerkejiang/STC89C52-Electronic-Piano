@@ -1,0 +1,4930 @@
+{
+  "version": "2.0.0",
+  "components": {
+    "gge54": {
+      "props": {
+        "Footprint": "4c57da7c83e64907860692c1d269771e",
+        "Designator": "C1",
+        "LCSC Part Name": "10uF ±20% 50V",
+        "Supplier Part": "C106654",
+        "Manufacturer": "AISHI(艾华集团)",
+        "Manufacturer Part": "ERS1HM100D11OT",
+        "Supplier Footprint": "插件,D5xL11mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191015/C438940_4B8E60A742BB0AE40DDEF87A5C89089D.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "edeeed87cbc746108d01291548c38636",
+        "3D Model Title": "CAP-TH_D5.0×H7.0×P2.0",
+        "3D Model Transform": "197.091,196.7911,0,0,0,0,0,0,-137.795",
+        "Value": "10uF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "50V",
+        "Pin Spacing": "2mm",
+        "Diameter": "5mm",
+        "Height - Seated (Max)": "11mm",
+        "Lifetime": "5000hrs@105℃",
+        "Name": "10uF",
+        "Description": "容值:10uF;精度:±20%;额定电压:50V;",
+        "Device": "f48d034e133e497d92ae74982319f81d",
+        "Unique ID": "gge54",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e4813",
+        "DeviceName": "ERS1HM100D11OT",
+        "FootprintName": "CAP-TH_BD5.0-P2.00-D0.8-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RST"
+        }
+      }
+    },
+    "gge7": {
+      "props": {
+        "Footprint": "809b9e2bd4cd48f8816458ef617b3c82",
+        "Designator": "C5",
+        "LCSC Part Name": "100nF ±20% 50V",
+        "Supplier Part": "C254085",
+        "Manufacturer": "Dersonic(德尔创)",
+        "Manufacturer Part": "CC1H104MC1FD3F6C10MF",
+        "Supplier Footprint": "插件,P=5.08mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200826/C254085_159DD65BF32BF11C9168D341BCE23E6F.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "08e3d7481fc7486bb1b263873f51e1e1",
+        "3D Model Title": "CAP-TH_BD5.0-W2.5-P5.08",
+        "3D Model Transform": "224.652,98.425,0,0,0,0,-0.005,0,-137.795",
+        "Value": "100nF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "50V",
+        "Pin Spacing": "5.08mm",
+        "Temperature Coefficient": "Y5V",
+        "Diameter": "6mm",
+        "Body Thickness": "2.2mm",
+        "Name": "100nF",
+        "Description": "容值:100nF;精度:±20%;额定电压:50V;温度系数:Y5V;",
+        "Device": "df795c68149c4b978f2816a5311e7ff8",
+        "Unique ID": "gge7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e7558",
+        "DeviceName": "CC1H104MC1FD3F6C10MF",
+        "FootprintName": "CAP-TH_L5.0-W2.5-P5.00-D1.0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "gge60": {
+      "props": {
+        "Footprint": "4256cae3cbc648e7912dfa8697fc87e1",
+        "Designator": "H1",
+        "3D Model Title": "HDR-TH_4P-P2.54-M-LI-1X4P",
+        "3D Model": "112f4d05e8d64e99ab9a333894bea4f9",
+        "LCSC Part Name": "间距:2.54mm 1x4P 直插 方针",
+        "Supplier Part": "C2691448",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-04P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492403_F9F19131791D08044AD4F84F8E751A34.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model Transform": "399.999,104.7242,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "4P",
+        "Current Rating (Max)": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "-",
+        "Operating Temperature Range": "-40℃~+105℃",
+        "Color": "黑色",
+        "Name": "PZ254V-11-04P",
+        "Description": "插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:4P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:-;工作温度范围:-40℃~+105℃;颜色:黑色;",
+        "Device": "f7c7a69674cc48db9d3b2a88117dc7c9",
+        "Unique ID": "gge60",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e6860",
+        "DeviceName": "PZ254V-11-04P",
+        "FootprintName": "HDR-TH_4P-P2.54-V-M",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator",
+        "3D Model Title",
+        "3D Model"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS_TTL"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RX_EXT"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "P31"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "gge65": {
+      "props": {
+        "Footprint": "5c27163b4e6c4d3f9a659aa4cfa56da0",
+        "Designator": "Q1",
+        "LCSC Part Name": "H档(200-350)",
+        "Supplier Part": "C2147",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "S8550 2TY(RANGE:200-350)",
+        "Supplier Footprint": "SOT-23",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20120512/1457706508743.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "c62791f0466c4ae2a892c056b845b0ca",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+        "type": "PNP",
+        "Current - Collector(Ic)": "500mA",
+        "Collector - Emitter Voltage VCEO": "25V",
+        "Pd - Power Dissipation": "300mW",
+        "DC Current Gain": "120@50mA,1V",
+        "Transition frequency(fT)": "150MHz",
+        "Current - Collector Cutoff": "100nA",
+        "Vce Saturation(VCE(sat))": "600mV",
+        "Operating Temperature": "-55℃~+150℃",
+        "Name": "S8550 2TY(RANGE:200-350)",
+        "Description": "晶体管类型:PNP;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):120@50mA,1V;",
+        "Device": "d38ca659bb87472d9eb0767a762dbe42",
+        "Unique ID": "gge65",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e9511",
+        "DeviceName": "S8550 2TY(RANGE:200-350)",
+        "FootprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BZ_BASE"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "BZ_POS"
+        }
+      }
+    },
+    "gge2": {
+      "props": {
+        "Footprint": "2a9bbbe07f1d4d33ba66bf4cc44cb089",
+        "Designator": "SW17",
+        "3D Model Title": "SW-TH_SK-12E12-G5",
+        "3D Model": "63ecb7c3b60e41c79481f203e3e77e6b",
+        "LCSC Part Name": "卧插双档 滑动开关",
+        "Supplier Part": "C136720",
+        "Manufacturer": "韩国韩荣",
+        "Manufacturer Part": "SK-12E12-G5",
+        "Supplier Footprint": "插件",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210810/880D64C2F8CCE477762EFCC00B7B7681.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model Transform": "507.874,401.575,0,90,0,0,105,0,-137.795",
+        "Circuit": "单刀双掷",
+        "Actuator Style": "矩形柱状",
+        "Pin Style": "PC引脚",
+        "Switch Height": "10.6mm",
+        "Mounting Style": "侧插",
+        "Current Rating (DC)": "-",
+        "Voltage Rating (DC)": "-",
+        "Current Rating (AC)": "-",
+        "Voltage Rating (AC)": "-",
+        "Mechanical Life": "5千次",
+        "Operating Temperature": "-25℃~+70℃",
+        "Name": "SK-12E12-G5",
+        "Description": "电路结构:单刀双掷;安装方式:侧插;额定电流(DC):-;额定电压(DC):-;额定电流(AC):-;额定电压(AC):-;机械寿命:5千次;",
+        "Device": "04967b6cf3c549d1a6c0d8b5ae589112",
+        "Unique ID": "gge2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e7115",
+        "DeviceName": "SK-12E12-G5",
+        "FootprintName": "SW-TH_SK-12E12-G5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator",
+        "3D Model Title",
+        "3D Model"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VIN_SW"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "VCC_SW"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND"
+        }
+      }
+    },
+    "gge28": {
+      "props": {
+        "Footprint": "b909db61985644cfa0f5595a08d1847c",
+        "Designator": "U1",
+        "LCSC Part Name": "STC89C52RC-40I-PDIP40",
+        "Supplier Part": "C14022",
+        "Manufacturer": "STC",
+        "Manufacturer Part": "STC89C52RC-40I-PDIP40",
+        "Supplier Footprint": "DIP-40",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250219/C2F0DDDE7C5E9ADA5B33742D18630F09.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "16d4686a009b4ddca948f91eddb57b14",
+        "3D Model Title": "DIP-40_L52.3-W13.8-H4.0-LS15.24-P2.54",
+        "3D Model Transform": "2059.051,615.743,0,0,0,0,0,0,-118.11",
+        "CPU Core": "51系列",
+        "Program Storage Size": "8KB",
+        "Program Memory Type": "FLASH",
+        "Number of I/O": "35",
+        "Voltage - Supply": "3.3V~5.5V",
+        "Applications": "-",
+        "Name": "STC89C52RC-40I-PDIP40",
+        "Description": "CPU内核:51系列;应用领域:-;",
+        "Device": "a7dad258456a4d77963da8cd1c89afb8",
+        "Unique ID": "gge28",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e2539",
+        "DeviceName": "STC89C52RC-40I-PDIP40",
+        "FootprintName": "DIP-40_L52.0-W13.7-P2.54-LS15.2-BL",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P10"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P11"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "P16"
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "P17"
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "RST"
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "P30"
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "P31"
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "P32"
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "P33"
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "P34"
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "P35"
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "P36"
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "P37"
+        },
+        "18": {
+          "name": "",
+          "number": "18",
+          "net": "XTAL2"
+        },
+        "19": {
+          "name": "",
+          "number": "19",
+          "net": "XTAL1"
+        },
+        "20": {
+          "name": "",
+          "number": "20",
+          "net": "GND"
+        },
+        "21": {
+          "name": "",
+          "number": "21",
+          "net": "P20"
+        },
+        "22": {
+          "name": "",
+          "number": "22",
+          "net": "P21"
+        },
+        "23": {
+          "name": "",
+          "number": "23",
+          "net": "P22"
+        },
+        "24": {
+          "name": "",
+          "number": "24",
+          "net": "P23"
+        },
+        "25": {
+          "name": "",
+          "number": "25",
+          "net": "P24"
+        },
+        "26": {
+          "name": "",
+          "number": "26",
+          "net": "P25"
+        },
+        "27": {
+          "name": "",
+          "number": "27",
+          "net": "P26"
+        },
+        "28": {
+          "name": "",
+          "number": "28",
+          "net": "P27"
+        },
+        "29": {
+          "name": "",
+          "number": "29",
+          "net": ""
+        },
+        "30": {
+          "name": "",
+          "number": "30",
+          "net": ""
+        },
+        "31": {
+          "name": "",
+          "number": "31",
+          "net": "$1N4673"
+        },
+        "32": {
+          "name": "",
+          "number": "32",
+          "net": ""
+        },
+        "33": {
+          "name": "",
+          "number": "33",
+          "net": ""
+        },
+        "34": {
+          "name": "",
+          "number": "34",
+          "net": ""
+        },
+        "35": {
+          "name": "",
+          "number": "35",
+          "net": ""
+        },
+        "36": {
+          "name": "",
+          "number": "36",
+          "net": ""
+        },
+        "37": {
+          "name": "",
+          "number": "37",
+          "net": ""
+        },
+        "38": {
+          "name": "",
+          "number": "38",
+          "net": ""
+        },
+        "39": {
+          "name": "",
+          "number": "39",
+          "net": ""
+        },
+        "40": {
+          "name": "",
+          "number": "40",
+          "net": "+5V"
+        }
+      }
+    },
+    "gge56": {
+      "props": {
+        "Footprint": "80e956352247470c8e5bac959597cab8",
+        "Designator": "X1",
+        "LCSC Part Name": "11.0592MHz ±20ppm 20pF",
+        "Supplier Part": "C2203",
+        "Manufacturer": "YXC(扬兴晶振)",
+        "Manufacturer Part": "X49SD110592MSD2SC",
+        "Supplier Footprint": "HC-49S",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20240329/977D7F2434F98B2BE33270BB9FF3D86D.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "a8e34f6c394c4d60ace7720f62d1ccdf",
+        "3D Model Title": "HC-49US_L11.0-W4.5-H3.5-P4.88",
+        "3D Model Transform": "432.46488,177.165,0,0,0,0,0,0,-137.795",
+        "Type": "直插晶振",
+        "Value": "11.0592MHz",
+        "Normal temperature Frequency Tolerance": "±20ppm",
+        "Load Capacitance": "20pF",
+        "Frequency Stability": "±30ppm",
+        "Operating Temperature": "-20℃~+70℃",
+        "Name": "11.0592MHz",
+        "Description": "晶振类型:直插晶振;频率:11.0592MHz;常温频差:±20ppm;负载电容:20pF;频率稳定度:±30ppm;",
+        "Device": "32448560d08e492ca2b96c8f8dc62b7c",
+        "Unique ID": "gge56",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e5068",
+        "DeviceName": "X49SD110592MSD2SC",
+        "FootprintName": "HC-49US_L11.5-W4.5-P4.88",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XTAL2"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "XTAL1"
+        }
+      }
+    },
+    "gge67": {
+      "props": {
+        "Footprint": "4d889f7f57524175a9668a932397347c",
+        "Designator": "BUZZER2",
+        "LCSC Part Name": "电磁式无源分体蜂鸣器5V",
+        "Supplier Part": "C409842",
+        "Manufacturer": "Fengming(锋鸣电子)",
+        "Manufacturer Part": "YS-MBZ12085C05R42",
+        "Supplier Footprint": "插件,D=12mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191217/C409842_D981B29AAA35E8D23D61A24851812BB0.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "e2e17a0a86d94c4484a5f7840b689d07",
+        "3D Model Title": "BUZ-TH_D12.0-H8.5-P6.5",
+        "3D Model Transform": "472.44,472.44,0,90,0,0,0,0,-177.165",
+        "Driver Circuitry": "无源(外部驱动)",
+        "Technology": "电磁式",
+        "Voltage - Supply": "3V~7V",
+        "Value": "2.048kHz",
+        "Sound Pressure Level(SPL)": "85dB",
+        "Diameter(φD)": "12mm",
+        "Height": "8.7mm",
+        "Name": "2.048kHz",
+        "Description": "驱动方式:无源(外部驱动);构造类型:电磁式;频率:2.048kHz;声压(SPL):85dB;",
+        "Device": "bcfdb54dd4b14fa0aa2a81f0e9b1f318",
+        "Unique ID": "gge67",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e9780",
+        "DeviceName": "YS-MBZ12085C05R42",
+        "FootprintName": "BUZ-TH_BD12.0-P6.50-D0.6-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BZ_POS"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "BZ_NEG"
+        }
+      }
+    },
+    "gge23_2": {
+      "props": {
+        "Footprint": "a3d6001729f340c6826a03ef73c26a02",
+        "Designator": "U2",
+        "LCSC Part Name": "输出:3.3V 电流:1A 耐压:12V",
+        "Supplier Part": "C347222",
+        "Manufacturer": "UMW(友台半导体)",
+        "Manufacturer Part": "AMS1117-3.3",
+        "Supplier Footprint": "SOT-223",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20241218/BAF0263FA2E44BCD8AF41AA4FA04EFAA.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "925194bf9823436183a3e0b978a8d076",
+        "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+        "3D Model Transform": "279.89794,255.905,0,180,0,0,-0.0005,-0.0005,0",
+        "Output Type": "固定",
+        "Voltage - Supply": "12V",
+        "Output Voltage": "3.3V",
+        "Output Current": "1A",
+        "Power Supply Rejection Ratio (PSRR)": "60dB@(120Hz)",
+        "Voltage Dropout": "1.3V@(1A)",
+        "standby current": "-",
+        "Noise": "-",
+        "Features": "过流保护",
+        "Operating Temperature": "-",
+        "Output Configuration": "正极",
+        "Number of Outputs": "1",
+        "Name": "AMS1117-3.3",
+        "Description": "输出类型:固定;工作电压:12V;输出电压:3.3V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);输出极性:正极;",
+        "Device": "03ac9067f29a4dcd882503b075c3b7b9",
+        "Unique ID": "gge23_2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e11465",
+        "DeviceName": "AMS1117-3.3_C347222",
+        "FootprintName": "SOT-223-4_L6.5-W3.5-P2.30-LS7.0-BR",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "+5V"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "3V3"
+        }
+      }
+    },
+    "gge22_1": {
+      "props": {
+        "Footprint": "515119d537864355b42eba3a77570300",
+        "Designator": "U3",
+        "3D Model Title": "OLED-TH_L27.8-W27.2-P2.54_C9900033791",
+        "3D Model": "bb65183306db4ca69fb52250be49b00e",
+        "LCSC Part Name": "0.96寸OLED显示屏窄白光IIC",
+        "Supplier Part": "C5248080",
+        "Manufacturer": "HS(汉昇)",
+        "Manufacturer Part": "HS96L03W2C03",
+        "Supplier Footprint": "-",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230627/763D01F79A90007632F098068C7C8AD9.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model Transform": "1070.864,1094.486,0,0,0,0,0,-468.503,0",
+        "Main Control Chip": "SSD1315",
+        "Interface Type": "I2C",
+        "Size": "0.96",
+        "Pixel Resolution": "128x64",
+        "Operating Temperature": "-40℃~+70℃",
+        "Name": "HS96L03W2C03",
+        "Description": "主控芯片:SSD1315;接口类型:I2C;尺寸(inch):0.96;像素分辨率:128x64;",
+        "Device": "d52feee84445480a9cb8c7a8c94ba13f",
+        "Unique ID": "gge22_1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e11222",
+        "DeviceName": "HS96L03W2C03",
+        "FootprintName": "OLED-TH_L27.8-W27.2-P2.54_C9900033791",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator",
+        "3D Model Title",
+        "3D Model"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "P10"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "P11"
+        }
+      }
+    },
+    "gge7_1": {
+      "props": {
+        "Footprint": "809b9e2bd4cd48f8816458ef617b3c82",
+        "Designator": "C10",
+        "LCSC Part Name": "100nF ±20% 50V",
+        "Supplier Part": "C254085",
+        "Manufacturer": "Dersonic(德尔创)",
+        "Manufacturer Part": "CC1H104MC1FD3F6C10MF",
+        "Supplier Footprint": "插件,P=5.08mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200826/C254085_159DD65BF32BF11C9168D341BCE23E6F.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "08e3d7481fc7486bb1b263873f51e1e1",
+        "3D Model Title": "CAP-TH_BD5.0-W2.5-P5.08",
+        "3D Model Transform": "224.652,98.425,0,0,0,0,-0.005,0,-137.795",
+        "Value": "100nF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "50V",
+        "Pin Spacing": "5.08mm",
+        "Temperature Coefficient": "Y5V",
+        "Diameter": "6mm",
+        "Body Thickness": "2.2mm",
+        "Name": "100nF",
+        "Description": "容值:100nF;精度:±20%;额定电压:50V;温度系数:Y5V;",
+        "Device": "df795c68149c4b978f2816a5311e7ff8",
+        "Unique ID": "gge7_1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e18265",
+        "DeviceName": "CC1H104MC1FD3F6C10MF",
+        "FootprintName": "CAP-TH_L5.0-W2.5-P5.00-D1.0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "pianoe5789505316844ad": {
+      "props": {
+        "Footprint": "814c68471c3bf48e",
+        "Designator": "D_FLY",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2480",
+        "Manufacturer": "MDD(辰达半导体)",
+        "Manufacturer Part": "SS14",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "2ad98c37c5614ad18681cbd22e4725e1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "3D Model Transform": "196.85,101.181,0,0,0,0,0,0,0",
+        "Diode Configuration": "",
+        "Voltage - Forward(Vf@If)": "",
+        "Voltage - DC Reverse(Vr)": "",
+        "Current - Rectified": "",
+        "Reverse Leakage Current (Ir)": "",
+        "Operating Junction Temperature Range": "",
+        "Non-Repetitive Peak Forward Surge Current": "",
+        "Power Dissipation": "",
+        "Name": "SS14",
+        "Description": "",
+        "Device": "4b3e87391ff95d1a",
+        "Unique ID": "pianoe5789505316844ad",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20654",
+        "DeviceName": "SS14_C2480",
+        "FootprintName": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BZ_POS"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "BZ_NEG"
+        }
+      }
+    },
+    "pianoe8de6d7413996160": {
+      "props": {
+        "Footprint": "814c68471c3bf48e",
+        "Designator": "D_RX",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2480",
+        "Manufacturer": "MDD(辰达半导体)",
+        "Manufacturer Part": "SS14",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "2ad98c37c5614ad18681cbd22e4725e1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "3D Model Transform": "196.85,101.181,0,0,0,0,0,0,0",
+        "Diode Configuration": "",
+        "Voltage - Forward(Vf@If)": "",
+        "Voltage - DC Reverse(Vr)": "",
+        "Current - Rectified": "",
+        "Reverse Leakage Current (Ir)": "",
+        "Operating Junction Temperature Range": "",
+        "Non-Repetitive Peak Forward Surge Current": "",
+        "Power Dissipation": "",
+        "Name": "SS14",
+        "Description": "",
+        "Device": "4b3e87391ff95d1a",
+        "Unique ID": "pianoe8de6d7413996160",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20657",
+        "DeviceName": "SS14_C2480",
+        "FootprintName": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RX_EXT"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P30"
+        }
+      }
+    },
+    "pianod70973b84df829ea": {
+      "props": {
+        "Footprint": "814c68471c3bf48e",
+        "Designator": "D_TTL",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2480",
+        "Manufacturer": "MDD(辰达半导体)",
+        "Manufacturer Part": "SS14",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "2ad98c37c5614ad18681cbd22e4725e1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "3D Model Transform": "196.85,101.181,0,0,0,0,0,0,0",
+        "Diode Configuration": "",
+        "Voltage - Forward(Vf@If)": "",
+        "Voltage - DC Reverse(Vr)": "",
+        "Current - Rectified": "",
+        "Reverse Leakage Current (Ir)": "",
+        "Operating Junction Temperature Range": "",
+        "Non-Repetitive Peak Forward Surge Current": "",
+        "Power Dissipation": "",
+        "Name": "SS14",
+        "Description": "",
+        "Device": "4b3e87391ff95d1a",
+        "Unique ID": "pianod70973b84df829ea",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20656",
+        "DeviceName": "SS14_C2480",
+        "FootprintName": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VIN_SW"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VBUS_TTL"
+        }
+      }
+    },
+    "piano0b48d7eb6383ee37": {
+      "props": {
+        "Footprint": "814c68471c3bf48e",
+        "Designator": "D_USB",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2480",
+        "Manufacturer": "MDD(辰达半导体)",
+        "Manufacturer Part": "SS14",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "2ad98c37c5614ad18681cbd22e4725e1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "3D Model Transform": "196.85,101.181,0,0,0,0,0,0,0",
+        "Diode Configuration": "",
+        "Voltage - Forward(Vf@If)": "",
+        "Voltage - DC Reverse(Vr)": "",
+        "Current - Rectified": "",
+        "Reverse Leakage Current (Ir)": "",
+        "Operating Junction Temperature Range": "",
+        "Non-Repetitive Peak Forward Surge Current": "",
+        "Power Dissipation": "",
+        "Name": "SS14",
+        "Description": "",
+        "Device": "4b3e87391ff95d1a",
+        "Unique ID": "piano0b48d7eb6383ee37",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20655",
+        "DeviceName": "SS14_C2480",
+        "FootprintName": "SMA_L4.2-W2.6-LS5.0-RD_1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VIN_SW"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VBUS_USB"
+        }
+      }
+    },
+    "piano382745687de01891": {
+      "props": {
+        "Footprint": "90460e7982914c05",
+        "Designator": "F1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C315893",
+        "Manufacturer": "Littelfuse(美国力特)",
+        "Manufacturer Part": "1206L050/15YR-A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "89a1f13db2384da588040e0b3c55bf66|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R1206_L3.2-W1.6-H0.6",
+        "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Voltage - Max": "",
+        "Current - Max": "",
+        "Hold Current": "",
+        "Trip Current": "",
+        "Power Dissipation": "",
+        "Resistance - Initial (Ri) (Min)": "",
+        "Resistance - Post Trip (R1) (Max)": "",
+        "Time to Trip(Max)": "",
+        "Operating Temperature": "",
+        "Length": "",
+        "Width": "",
+        "Height": "",
+        "Pitch": "",
+        "Name": "1206L050/15YR-A",
+        "Description": "",
+        "Device": "f76c3795fb0863fe",
+        "Unique ID": "piano382745687de01891",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20652",
+        "DeviceName": "1206L050/15YR-A",
+        "FootprintName": "R1206",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VCC_SW"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "piano60d5fdb744ae2758": {
+      "props": {
+        "Footprint": "358fca0c3f845ede",
+        "Designator": "R16",
+        "LCSC Part Name": "",
+        "Supplier Part": "C118939",
+        "Manufacturer": "BOCHEN(博晨)",
+        "Manufacturer Part": "3296W-1-201",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "b182808559bb43bda9e7de64b64134cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "3296W",
+        "3D Model Transform": "374.015,188.976,0,180,0,0,0,0,-137.795",
+        "Value": "",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Number of Turns": "",
+        "Name": "",
+        "Description": "",
+        "Device": "c901a947f8f55e15",
+        "Unique ID": "piano60d5fdb744ae2758",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20651",
+        "DeviceName": "3296W-1-201",
+        "FootprintName": "RES-ADJ-TH_3P-L9.5-W4.9-P2.50-L_3296W",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BZ_NEG"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "BZ_NEG"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        }
+      }
+    },
+    "piano2b7bc37873ac9252": {
+      "props": {
+        "Footprint": "39c10442b2dda399",
+        "Designator": "USB1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C456012",
+        "Manufacturer": "SHOU HAN(首韩)",
+        "Manufacturer Part": "TYPE-C 6P",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "c676c28a9ced4874b57ea285c41c5182|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "TYPE-C-SMD_6P-L8.9-W6.8-H3.2-P1.00",
+        "3D Model Transform": "351.9678,267.716,0,180,0,0,0,-48.226,-39.37",
+        "Connector Type": "",
+        "Protocol Standard": "",
+        "Gender": "",
+        "Mounting Type": "",
+        "Number of Contacts": "",
+        "Number of Ports": "",
+        "Current Rating-Power": "",
+        "Voltage Rating": "",
+        "Connect-Disconnect Life": "",
+        "Supplementary Features": "",
+        "Center Height": "",
+        "Length": "",
+        "Detection color": "",
+        "Operating Temperature": "",
+        "Name": "TYPE-C 6P",
+        "Description": "",
+        "Device": "63a8ed45b0eb7b07",
+        "Unique ID": "piano2b7bc37873ac9252",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20653",
+        "DeviceName": "TYPE-C 6P",
+        "FootprintName": "TYPE-C-SMD_TYPE-C-6P_1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "GND"
+        },
+        "B12": {
+          "name": "",
+          "number": "B12",
+          "net": "GND"
+        },
+        "B9": {
+          "name": "",
+          "number": "B9",
+          "net": "VBUS_USB"
+        },
+        "A5": {
+          "name": "",
+          "number": "A5",
+          "net": "CC1"
+        },
+        "B5": {
+          "name": "",
+          "number": "B5",
+          "net": "CC2"
+        },
+        "A9": {
+          "name": "",
+          "number": "A9",
+          "net": "VBUS_USB"
+        },
+        "A12": {
+          "name": "",
+          "number": "A12",
+          "net": "GND"
+        }
+      }
+    },
+    "gge1": {
+      "props": {
+        "Footprint": "990db4205a4fee05",
+        "Designator": "C7",
+        "LCSC Part Name": "10uF ±20% 50V",
+        "Supplier Part": "C47344184",
+        "Manufacturer": "JIERR(捷而瑞)",
+        "Manufacturer Part": "ERG50V10M5X11",
+        "Supplier Footprint": "插件,D5xL11mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ERG50V10M5X11/49556625.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "230b3bd6484f4b52b9cf74c8bd6c6199|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "CAP-TH_BD5.0-P2.00-D0.5-FD-A",
+        "3D Model Transform": "197.2437,197.23953,0,0,0,0,0,0,-196.85",
+        "Value": "10uF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "50V",
+        "Ripple Current": "180mA@100kHz",
+        "Equivalent Series Resistance(ESR)": "1.3Ω@100kHz",
+        "Pin Spacing": "2mm",
+        "Diameter": "5mm",
+        "Height - Seated (Max)": "11mm",
+        "Lifetime": "2000hrs@105℃",
+        "Operating Temperature": "-40℃~+105℃",
+        "Polarity type": "有极性",
+        "Name": "10uF",
+        "Description": "容值:10uF;精度:±20%;精度:±20%;额定电压:50V;纹波电流:180mA@100kHz;等效串联电阻(ESR):1.3Ω@100kHz;",
+        "Device": "f8e70d51a561ccd7",
+        "Unique ID": "gge1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e11385",
+        "DeviceName": "ERG50V10M5X11",
+        "FootprintName": "CAP-TH_BD5.0-P2.00-D0.5-FD-A",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "gge27": {
+      "props": {
+        "Name": "SMF5.0CA",
+        "Designator": "D2",
+        "Footprint": "995396ec408df25a",
+        "LCSC Part Name": "双向TVS 5V截止 峰值浪涌电流：21.7A@10/1000us",
+        "Supplier Part": "C19077498",
+        "Manufacturer": "R+O(宏嘉诚)",
+        "Manufacturer Part": "SMF5.0CA",
+        "Supplier Footprint": "SOD-123FL",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SMF5.0CA/20275583.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "73da169145e54c10bb03becaebea3e0a",
+        "3D Model Title": "SOD-123FL_L2.7-W1.8-LS3.8-BI",
+        "3D Model Transform": "147.6375,68.898,0,0,0,0,0,0,0",
+        "polarity": "双向",
+        "Reverse Stand-Off Voltage (Vrwm)": "5V",
+        "Maximum Clamping Voltage": "9.2V",
+        "Peak Pulse Current (Ipp)": "21.7A@10/1000us",
+        "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+        "Breakdown Voltage": "6.4V",
+        "Reverse Leakage Current (Ir)": "400uA",
+        "Number of Lines": "单路",
+        "Operating Temperature": "-55℃~+150℃",
+        "level of protection": "IEC 61000-4-2",
+        "Type": "TVS",
+        "Junction Capacitance": "-",
+        "Description": "极性:双向;反向截止电压(Vrwm):5V;钳位电压:9.2V;峰值脉冲电流(Ipp):21.7A@10/1000us;峰值脉冲功率(Ppp):200W@10/1000us;击穿电压(VBR):7V;",
+        "Device": "528a94e385e84ce0a66385ed96480cb3",
+        "Unique ID": "gge27",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e7350",
+        "Polarity": "双向",
+        "Clamping Voltage": "9.2V",
+        "Voltage - Breakdown": "7V",
+        "Number of Channels": "单路",
+        "DeviceName": "SMF5.0CA_C19077498",
+        "FootprintName": "SOD-123FL_L2.7-W1.8-LS3.8-BI",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Name",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_9cf6ec446a7bf5c3": {
+      "props": {
+        "Footprint": "2e353b443c7ed3c7",
+        "Designator": "C2",
+        "LCSC Part Name": "",
+        "Supplier Part": "C123152",
+        "Manufacturer": "TORCH(火炬)",
+        "Manufacturer Part": "CC4-0805-CG-50V-20pF-J",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f657e7819ee0481b9510acb89a450e41|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "CAP-TH_L4.8-W3.2-H6.8-P5.08",
+        "3D Model Transform": "215.7476,125.984,0,0,0,0,0,0,-137.795",
+        "Value": "20pF",
+        "Tolerance": "",
+        "Voltage Rating": "",
+        "Temperature Coefficient": "",
+        "Pin Spacing": "",
+        "Name": "20pF",
+        "Description": "",
+        "Device": "abfc28f594cc203d",
+        "Unique ID": "th4_9cf6ec446a7bf5c3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20691",
+        "DeviceName": "CC4-0805-CG-50V-20pF-J",
+        "FootprintName": "CAP-TH_L4.8-W3.2-P5.08-D0.5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "XTAL2"
+        }
+      }
+    },
+    "th4_f5b9cb22dc5cde51": {
+      "props": {
+        "Footprint": "2e353b443c7ed3c7",
+        "Designator": "C3",
+        "LCSC Part Name": "",
+        "Supplier Part": "C123152",
+        "Manufacturer": "TORCH(火炬)",
+        "Manufacturer Part": "CC4-0805-CG-50V-20pF-J",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f657e7819ee0481b9510acb89a450e41|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "CAP-TH_L4.8-W3.2-H6.8-P5.08",
+        "3D Model Transform": "215.7476,125.984,0,0,0,0,0,0,-137.795",
+        "Value": "20pF",
+        "Tolerance": "",
+        "Voltage Rating": "",
+        "Temperature Coefficient": "",
+        "Pin Spacing": "",
+        "Name": "20pF",
+        "Description": "",
+        "Device": "abfc28f594cc203d",
+        "Unique ID": "th4_f5b9cb22dc5cde51",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20692",
+        "DeviceName": "CC4-0805-CG-50V-20pF-J",
+        "FootprintName": "CAP-TH_L4.8-W3.2-P5.08-D0.5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "XTAL1"
+        }
+      }
+    },
+    "th4_dc90b51f266b7062": {
+      "props": {
+        "Footprint": "5635b44f3daff58f",
+        "Designator": "C6",
+        "LCSC Part Name": "",
+        "Supplier Part": "C106648",
+        "Manufacturer": "AISHI(艾华集团)",
+        "Manufacturer Part": "ERS1EM220D11OT",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "edeeed87cbc746108d01291548c38636|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "CAP-TH_D5.0×H7.0×P2.0",
+        "3D Model Transform": "197.091,196.7911,0,0,0,0,0,0,-137.795",
+        "Value": "22uF",
+        "Tolerance": "",
+        "Voltage Rating": "",
+        "Ripple Current": "",
+        "Equivalent Series Resistance(ESR)": "",
+        "Pin Spacing": "",
+        "Diameter": "",
+        "Height - Seated (Max)": "",
+        "Lifetime": "",
+        "Operating Temperature": "",
+        "Polarity type": "",
+        "Name": "22uF",
+        "Description": "",
+        "Device": "828fa31f7fc5e0e3",
+        "Unique ID": "th4_dc90b51f266b7062",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20693",
+        "DeviceName": "ERS1EM220D11OT",
+        "FootprintName": "CAP-TH_BD5.0-P2.00-D0.8-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_55a004adcd7b5965": {
+      "props": {
+        "Footprint": "5635b44f3daff58f",
+        "Designator": "C9",
+        "LCSC Part Name": "",
+        "Supplier Part": "C106648",
+        "Manufacturer": "AISHI(艾华集团)",
+        "Manufacturer Part": "ERS1EM220D11OT",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "edeeed87cbc746108d01291548c38636|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "CAP-TH_D5.0×H7.0×P2.0",
+        "3D Model Transform": "197.091,196.7911,0,0,0,0,0,0,-137.795",
+        "Value": "22uF",
+        "Tolerance": "",
+        "Voltage Rating": "",
+        "Ripple Current": "",
+        "Equivalent Series Resistance(ESR)": "",
+        "Pin Spacing": "",
+        "Diameter": "",
+        "Height - Seated (Max)": "",
+        "Lifetime": "",
+        "Operating Temperature": "",
+        "Polarity type": "",
+        "Name": "22uF",
+        "Description": "",
+        "Device": "828fa31f7fc5e0e3",
+        "Unique ID": "th4_55a004adcd7b5965",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20701",
+        "DeviceName": "ERS1EM220D11OT",
+        "FootprintName": "CAP-TH_BD5.0-P2.00-D0.8-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_3e10354842688645": {
+      "props": {
+        "Footprint": "809b9e2bd4cd48f8816458ef617b3c82",
+        "Designator": "C_3V3",
+        "LCSC Part Name": "",
+        "Supplier Part": "C254085",
+        "Manufacturer": "Dersonic(德尔创)",
+        "Manufacturer Part": "CC1H104MC1FD3F6C10MF",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "08e3d7481fc7486bb1b263873f51e1e1",
+        "3D Model Title": "CAP-TH_BD5.0-W2.5-P5.08",
+        "3D Model Transform": "224.652,98.425,0,0,0,0,-0.005,0,-137.795",
+        "Value": "100nF",
+        "Tolerance": "",
+        "Voltage Rating": "",
+        "Pin Spacing": "",
+        "Temperature Coefficient": "",
+        "Diameter": "",
+        "Body Thickness": "",
+        "Name": "100nF",
+        "Description": "",
+        "Device": "df795c68149c4b978f2816a5311e7ff8",
+        "Unique ID": "th4_3e10354842688645",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20716",
+        "DeviceName": "CC1H104MC1FD3F6C10MF",
+        "FootprintName": "CAP-TH_L5.0-W2.5-P5.00-D1.0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_3682ef4335fd709d": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_3682ef4335fd709d",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20661",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3435"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P17"
+        }
+      }
+    },
+    "th4_fc093c6745a7c6aa": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED2",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_fc093c6745a7c6aa",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20662",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3474"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P32"
+        }
+      }
+    },
+    "th4_cd8846dc9cc86124": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED3",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_cd8846dc9cc86124",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20663",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3513"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P33"
+        }
+      }
+    },
+    "th4_7629a8ba0a72d0de": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED4",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_7629a8ba0a72d0de",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20664",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3552"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P34"
+        }
+      }
+    },
+    "th4_be377d33157aa6b7": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED5",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_be377d33157aa6b7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20665",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3591"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P35"
+        }
+      }
+    },
+    "th4_eddfcb8e461ecdd3": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED6",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_eddfcb8e461ecdd3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20666",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3630"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P36"
+        }
+      }
+    },
+    "th4_1ff203535572e4a1": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED7",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_1ff203535572e4a1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20667",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3669"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P37"
+        }
+      }
+    },
+    "th4_e8ccabc2c6f8ed8a": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED8",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_e8ccabc2c6f8ed8a",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20668",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3708"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P23"
+        }
+      }
+    },
+    "th4_bd0d35ced47c6ff2": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED9",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_bd0d35ced47c6ff2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20669",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3747"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P24"
+        }
+      }
+    },
+    "th4_86b82e2a31b6cbb7": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED10",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_86b82e2a31b6cbb7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20670",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3786"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P26"
+        }
+      }
+    },
+    "th4_1baba9cb30686b2a": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED11",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_1baba9cb30686b2a",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20671",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3825"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P27"
+        }
+      }
+    },
+    "th4_d9ce26d74e5c03b4": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED12",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_d9ce26d74e5c03b4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20672",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3396"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P16"
+        }
+      }
+    },
+    "th4_9972eca708c9df86": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED14",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_9972eca708c9df86",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20699",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N18077"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_853cfdb8937cf9d2": {
+      "props": {
+        "Footprint": "34a361566d5bfa6a",
+        "Designator": "LED15",
+        "LCSC Part Name": "",
+        "Supplier Part": "C84774",
+        "Manufacturer": "EVERLIGHT(亿光)",
+        "Manufacturer Part": "204-10SDRD/S530-A3-L",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "7a5158147ccf41a18926a05cf5a7749d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "LED-TH_BD3.8-P2.54-FD",
+        "3D Model Transform": "139.516,157.15173,0,0,0,0,-9.054,-1.181,-137.795",
+        "Lamp Holder Type": "",
+        "Illumination Color": "",
+        "Voltage - Forward(Vf)": "",
+        "Power(Watts)": "",
+        "Test Current": "",
+        "Wavelength - Dominant": "",
+        "Peak Wavelength": "",
+        "Diode Configuration": "",
+        "Lens Color": "",
+        "Color Temperature": "",
+        "Luminous Intensity": "",
+        "Viewing Angle": "",
+        "Mounting Style": "",
+        "Operating Temperature": "",
+        "Name": "204-10SDRD/S530-A3-L",
+        "Description": "",
+        "Device": "cc7785725861d9fb",
+        "Unique ID": "th4_853cfdb8937cf9d2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20700",
+        "DeviceName": "204-10SDRD/S530-A3-L",
+        "FootprintName": "LED-TH_BD3.8-P2.54-FD",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N18073"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_4d36ff6742eb09cf": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_4d36ff6742eb09cf",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20673",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3396"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_2423e3638b49e337": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R2",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_2423e3638b49e337",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20674",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3435"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_16e50454eaa7c6c2": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R3",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_16e50454eaa7c6c2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20675",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3474"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_c69b6430cf6b5d44": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R4",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_c69b6430cf6b5d44",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20676",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3513"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_b486390f95798c5a": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R5",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_b486390f95798c5a",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20677",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3552"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_7979a6b13fef9ef3": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R6",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_7979a6b13fef9ef3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20678",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3591"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_38ea1320275c8880": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R7",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_38ea1320275c8880",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20679",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3630"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_98d652246ce57b6c": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R8",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_98d652246ce57b6c",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20680",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3669"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_3821a154c279c09f": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R9",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_3821a154c279c09f",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20681",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3708"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_d634889cf7726b3f": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R10",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_d634889cf7726b3f",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20682",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3747"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_83114e2744c833e1": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R11",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_83114e2744c833e1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20683",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3786"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_399ec1003d970aa7": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R12",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_399ec1003d970aa7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20684",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N3825"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_6626690c0dab5c41": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R13",
+        "LCSC Part Name": "",
+        "Supplier Part": "C173023",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-4K7",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "4.7kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "4.7kΩ",
+        "Description": "",
+        "Device": "f6bbd5342503ef31",
+        "Unique ID": "th4_6626690c0dab5c41",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20688",
+        "DeviceName": "MFR-25FTE52-4K7",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N4673"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_f86cdbf7b747873c": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R14",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172967",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-10K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "10kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "10kΩ",
+        "Description": "",
+        "Device": "c42e2f9b3b94db83",
+        "Unique ID": "th4_f86cdbf7b747873c",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20690",
+        "DeviceName": "MFR-25FTE52-10K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RST"
+        }
+      }
+    },
+    "th4_c1c72b4312b15291": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R15",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_c1c72b4312b15291",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20694",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P25"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "BZ_BASE"
+        }
+      }
+    },
+    "th4_ccb705622ee5bf09": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R17",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172967",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-10K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "10kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "10kΩ",
+        "Description": "",
+        "Device": "c42e2f9b3b94db83",
+        "Unique ID": "th4_ccb705622ee5bf09",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20695",
+        "DeviceName": "MFR-25FTE52-10K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P10"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3"
+        }
+      }
+    },
+    "th4_e70213c28547c707": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R18",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172967",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-10K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "10kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "10kΩ",
+        "Description": "",
+        "Device": "c42e2f9b3b94db83",
+        "Unique ID": "th4_e70213c28547c707",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20696",
+        "DeviceName": "MFR-25FTE52-10K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P11"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3"
+        }
+      }
+    },
+    "th4_bde22b957e5a1fa9": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R19",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_bde22b957e5a1fa9",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20697",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N18073"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "th4_b7ad0d89205deff3": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R20",
+        "LCSC Part Name": "",
+        "Supplier Part": "C172978",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-1K",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "1kΩ",
+        "Description": "",
+        "Device": "71ee6d827a23cb9a",
+        "Unique ID": "th4_b7ad0d89205deff3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20698",
+        "DeviceName": "MFR-25FTE52-1K",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "$1N18077"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3"
+        }
+      }
+    },
+    "th4_5cd6ab910bb8ae0e": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R_CC1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C173033",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-5K1",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "5.1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "5.1kΩ",
+        "Description": "",
+        "Device": "4811e9ae3c5ccb9f",
+        "Unique ID": "th4_5cd6ab910bb8ae0e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20714",
+        "DeviceName": "MFR-25FTE52-5K1",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "CC1"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_680d5c426523ff84": {
+      "props": {
+        "Footprint": "147035e1bcac3f75",
+        "Designator": "R_CC2",
+        "LCSC Part Name": "",
+        "Supplier Part": "C173033",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "MFR-25FTE52-5K1",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "463263665006444ab7a47bd11b0cf956|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "3D Model Transform": "427.165,94.32816,0,0,0,0,0,0,-196.85",
+        "Type": "",
+        "Value": "5.1kΩ",
+        "Tolerance": "",
+        "Power(Watts)": "",
+        "Temperature Coefficient": "",
+        "Operating Temperature": "",
+        "Name": "5.1kΩ",
+        "Description": "",
+        "Device": "4811e9ae3c5ccb9f",
+        "Unique ID": "th4_680d5c426523ff84",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20715",
+        "DeviceName": "MFR-25FTE52-5K1",
+        "FootprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "CC2"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_aa1a2ec0fd5a0c64": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW1",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_aa1a2ec0fd5a0c64",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20702",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P16"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P16"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_216c95e8a2993c04": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW2",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_216c95e8a2993c04",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20703",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P17"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P17"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_c3bccc3c0569336c": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW3",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_c3bccc3c0569336c",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20704",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P32"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P32"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_e5ec861d7c4827b4": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW4",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_e5ec861d7c4827b4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20705",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P33"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P33"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_92587c785c52d7f4": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW5",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_92587c785c52d7f4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20706",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P34"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P34"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_4c0e343baf4f25b2": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW6",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_4c0e343baf4f25b2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20707",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P35"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P35"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_f64464ce26427d2a": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW7",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_f64464ce26427d2a",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20708",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P36"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P36"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_bcd344c261b13d04": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW8",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_bcd344c261b13d04",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20709",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P37"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P37"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_a8462be593133229": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW9",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_a8462be593133229",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20710",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P23"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P23"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_9df3cfa889b7409f": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW10",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_9df3cfa889b7409f",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20711",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P24"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P24"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_c6ce9a2c6b2bdac7": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW11",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_c6ce9a2c6b2bdac7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20712",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P26"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P26"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_d67386ec4389d677": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW12",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_d67386ec4389d677",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20713",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P27"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P27"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_3281fd75074f1f22": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW13",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_3281fd75074f1f22",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20685",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P20"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P20"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_c4f553f2ed4e5397": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW14",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_c4f553f2ed4e5397",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20686",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P21"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P21"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_fcd4c9c460635f35": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW15",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_fcd4c9c460635f35",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20687",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "P22"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "P22"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "th4_d27d6ffa1d785908": {
+      "props": {
+        "Footprint": "b76eee56b3a2c2a1",
+        "Designator": "SW16",
+        "LCSC Part Name": "",
+        "Supplier Part": "C2888763",
+        "Manufacturer": "BZCN(博众电气)",
+        "Manufacturer Part": "TSD001B05018A",
+        "Supplier Footprint": "",
+        "JLCPCB Part Class": "",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "3D Model": "f12d4fb4f8314a3f92db4aebb329b432|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "3D Model Transform": "306.99781,236.22,0,0,0,0,0,0,-137.795",
+        "Actuator Style": "",
+        "Operating Force": "",
+        "Mounting Type": "",
+        "Length": "",
+        "Width": "",
+        "Switch Height": "",
+        "Contact Current": "",
+        "Voltage Rating": "",
+        "Life": "",
+        "Name": "TSD001B05018A",
+        "Description": "",
+        "Device": "adbcd714c75ec9a9",
+        "Unique ID": "th4_d27d6ffa1d785908",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I20689",
+        "DeviceName": "TSD001B05018A",
+        "FootprintName": "SW-TH_4P-L6.0-W6.0-P4.50-LS6.3",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "+5V"
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "RST"
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "RST"
+        }
+      }
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "copperThickness1oz": {
+        "name": "copperThickness1oz",
+        "isDefault": true,
+        "unit": "mil",
+        "strokeValue": {
+          "1": {
+            "default": 10,
+            "min": 5,
+            "max": 100
+          }
+        }
+      },
+      "copperThickness2oz": {
+        "name": "copperThickness2oz",
+        "isDefault": false,
+        "unit": "mil",
+        "strokeValue": {
+          "1": {
+            "default": 10,
+            "min": 8,
+            "max": 100
+          }
+        }
+      },
+      "5V": {
+        "name": "5V",
+        "isDefault": false,
+        "unit": "mil",
+        "strokeValue": {
+          "1": {
+            "default": 40,
+            "min": 5,
+            "max": 100
+          }
+        }
+      }
+    },
+    "netRule": {
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P30": {
+        "net": "P30",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P31": {
+        "net": "P31",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P32": {
+        "net": "P32",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P33": {
+        "net": "P33",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P34": {
+        "net": "P34",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P35": {
+        "net": "P35",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P36": {
+        "net": "P36",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P37": {
+        "net": "P37",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P23": {
+        "net": "P23",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P24": {
+        "net": "P24",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P26": {
+        "net": "P26",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P27": {
+        "net": "P27",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N9743": {
+        "net": "$1N9743",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "+5V": {
+        "net": "+5V",
+        "ruleMap": {
+          "TrackPhysics": "5V"
+        }
+      },
+      "RST": {
+        "net": "RST",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XTAL2": {
+        "net": "XTAL2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XTAL1": {
+        "net": "XTAL1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VCC": {
+        "net": "VCC",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3435": {
+        "net": "$1N3435",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3474": {
+        "net": "$1N3474",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3513": {
+        "net": "$1N3513",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3552": {
+        "net": "$1N3552",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3591": {
+        "net": "$1N3591",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3630": {
+        "net": "$1N3630",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3669": {
+        "net": "$1N3669",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3708": {
+        "net": "$1N3708",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3747": {
+        "net": "$1N3747",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3786": {
+        "net": "$1N3786",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3825": {
+        "net": "$1N3825",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N3396": {
+        "net": "$1N3396",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N4673": {
+        "net": "$1N4673",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P25": {
+        "net": "P25",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P20": {
+        "net": "P20",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P21": {
+        "net": "P21",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P22": {
+        "net": "P22",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N7257": {
+        "net": "$1N7257",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N9983": {
+        "net": "$1N9983",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P10": {
+        "net": "P10",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P11": {
+        "net": "P11",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "3V3": {
+        "net": "3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P17": {
+        "net": "P17",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "P16": {
+        "net": "P16",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N18077": {
+        "net": "$1N18077",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "$1N18073": {
+        "net": "$1N18073",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "5V": {
+        "net": "5V",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BZ_POS": {
+        "net": "BZ_POS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BZ_NEG": {
+        "net": "BZ_NEG",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VBUS_TTL": {
+        "net": "VBUS_TTL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RX_EXT": {
+        "net": "RX_EXT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BZ_BASE": {
+        "net": "BZ_BASE",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VIN_SW": {
+        "net": "VIN_SW",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VCC_SW": {
+        "net": "VCC_SW",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VBUS_USB": {
+        "net": "VBUS_USB",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC1": {
+        "net": "CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC2": {
+        "net": "CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPair": {}
+}

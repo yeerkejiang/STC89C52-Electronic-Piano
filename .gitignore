@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.OBJ
+*.LST
+*.M51
+firmware/PIANO2
+firmware/piano2.hex
+firmware/assets.bin
+firmware/tables.h
